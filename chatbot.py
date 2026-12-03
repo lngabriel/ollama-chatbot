@@ -17,6 +17,7 @@ while True:
 
     response = client.chat.completions.create(
         model="qwen2.5:3b",
+        max_tokens=500,
         messages=conversation_history,
     )
 
